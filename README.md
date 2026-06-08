@@ -1,16 +1,24 @@
-## Hi there 👋
 
-<!--
-**vronskiy12akk-cmyk/vronskiy12akk-cmyk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```md
+# [ SYSTEM ONLINE ]
 
-Here are some ideas to get you started:
+> Initializing developer profile...
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+User: vronskiy12akk-cmyk
+Role: Security Researcher / Fullstack Developer
+
+## Stack
+- C#
+- Python
+- Java
+- Bash
+
+## Interests
+- Reverse Engineering
+- Blockchain
+- Low-level systems
+- Automation
+
+## Status
+🟢 ACTIVE
+
